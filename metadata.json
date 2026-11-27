@@ -1,0 +1,6 @@
+{
+  "name": "Chocolate do Cerrado",
+  "description": "Chocolateria artesanal em Caldas Novas com panetones, cestas, doces e bebidas quentes feitos todos os dias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  /* Paleta disciplinada em HSL: Branco Gelo (#F8FAFC) + Laranja Queimado (#EA580C) + Cacau neutro */
+  --bg: 210 40% 98%;
+  --surface: 210 30% 95%;
+  --surface-elevated: 0 0% 100%;
+  --surface-warm: 24 38% 95%;
+
+  --ink: 18 32% 12%;
+  --ink-secondary: 20 18% 28%;
+  --ink-muted: 20 12% 44%;
+
+  --accent: 21 90% 48%;
+  --accent-hover: 21 92% 41%;
+  --accent-text: 21 90% 38%;
+  --accent-soft: 21 90% 95%;
+  --accent-foreground: 210 40% 98%;
+
+  --dark-surface: 18 34% 11%;
+  --dark-surface-elevated: 18 28% 16%;
+  --dark-ink: 210 40% 98%;
+  --dark-ink-muted: 24 18% 76%;
+  --dark-border: 18 22% 24%;
+
+  --border: 210 22% 88%;
+  --border-strong: 210 18% 78%;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Open Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: hsl(var(--bg));
+    color: hsl(var(--ink));
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    background-color: hsl(var(--bg));
+    color: hsl(var(--ink));
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: hsl(var(--accent) / 0.18);
+    color: hsl(var(--ink));
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
